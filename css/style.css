@@ -91,4 +91,36 @@ nav a:hover {
      object-fit: cover;
   border-radius: 50%;
   flex-shrink: 0;
+}
+
+#about .intro-card {
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+#about .intro-card h3 {
+  margin-top: 0;
+}
+#about .intro-card p {
+  line-height: 1.8;
+}
+#about .education {
+  margin-top: 32px;
+}
+#about .education-list {
+  list-style: none;
+  padding: 0;
+}
+#about .education-list li {
+  border-left: 4px solid #2563eb;
+  padding: 8px 20px;
+}
+#about .education-list h4 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+#about .education-list p {
+  margin: 0;
+  line-height: 1.8;
 }/*# sourceMappingURL=style.css.map */
