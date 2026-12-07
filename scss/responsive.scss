@@ -21,7 +21,7 @@
       height: 240px;
     }
 
-     .home-actions {
+    .home-actions {
       justify-content: center;
     }
   }
@@ -35,14 +35,26 @@
 
 @media (max-width: 600px) {
   nav {
-    flex-direction: column;
-    gap: 16px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px 12px;
     padding: 16px;
 
-    ul {
-      flex-wrap: wrap;
+    .site-logo {
+      font-size: 24px;
+    }
+
+    .download-button {
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+
+    .nav-links {
+      order: 1;
+      width: 100%;
       justify-content: center;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 20px;
     }
   }
 
