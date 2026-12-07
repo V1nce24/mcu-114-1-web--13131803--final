@@ -1,0 +1,34 @@
+const links = document.querySelectorAll(".nav-links a");
+const header = document.querySelector("header");
+
+function updateActiveLink() {
+  let currentId = "home";
+
+  links.forEach((link) => {
+    const target = document.querySelector(link.getAttribute("href"));
+
+    if (
+      target &&
+      target.getBoundingClientRect().top <= header.offsetHeight + 24
+    ) {
+      currentId = target.id;
+    }
+  });
+  const isAtBottom =
+    window.scrollY + window.innerHeight >=
+    document.documentElement.scrollHeight - 2;
+
+  if (isAtBottom) {
+    currentId = "contact";
+  }
+  links.forEach((link) => {
+    link.classList.toggle(
+      "active",
+      link.getAttribute("href") === `#${currentId}`,
+    );
+  });
+}
+
+window.addEventListener("scroll", updateActiveLink);
+window.addEventListener("resize", updateActiveLink);
+updateActiveLink();
