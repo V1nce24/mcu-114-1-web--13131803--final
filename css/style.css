@@ -123,4 +123,26 @@ nav a:hover {
 #about .education-list p {
   margin: 0;
   line-height: 1.8;
+}
+
+#skills .skill-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#skills .skill-label h3 {
+  margin: 0 0 12px;
+}
+#skills .skill-track {
+  height: 12px;
+  background-color: #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+#skills .skill-fill {
+  height: 100%;
+  background-color: #2563eb;
+}
+#skills .skill {
+  margin-bottom: 28px;
 }/*# sourceMappingURL=style.css.map */
