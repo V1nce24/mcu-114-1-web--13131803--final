@@ -1,9 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+
 html {
     scroll-behavior: smooth;
 }
 
 main section {
     min-height: 60vh;
+    max-width: 1120px;
+    margin-inline: auto;
     padding: 40px;
     scroll-margin-top: 80px;
 }
@@ -49,6 +55,8 @@ nav {
 #home {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 40px;
 
     .home-content {
         max-width: 600px;
@@ -84,4 +92,11 @@ nav {
         background-color: #1d4ed8;
     }
 }
+    .profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+    }
 }
