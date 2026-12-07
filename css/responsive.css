@@ -1,0 +1,64 @@
+@media (max-width: 900px) {
+  nav {
+    padding: 20px 24px;
+  }
+  nav ul {
+    gap: 16px;
+  }
+  main section {
+    padding: 40px 24px;
+  }
+  #home {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  #home .profile-photo {
+    width: 240px;
+    height: 240px;
+  }
+  #portfolio .project-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  main section {
+    padding: 32px 20px;
+    scroll-margin-top: 140px;
+  }
+  #home h1 {
+    font-size: 30px;
+  }
+  #home .profile-photo {
+    width: 200px;
+    height: 200px;
+  }
+  #about .intro-card {
+    padding: 24px;
+  }
+  #portfolio .project-list {
+    grid-template-columns: 1fr;
+  }
+  #portfolio .section-description {
+    margin-bottom: 40px;
+  }
+  footer .footer-links {
+    gap: 20px;
+  }
+  footer .footer-links a {
+    font-size: 18px;
+  }
+  footer .social-links {
+    gap: 16px;
+  }
+}/*# sourceMappingURL=responsive.css.map */
