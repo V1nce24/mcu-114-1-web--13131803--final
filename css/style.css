@@ -36,7 +36,8 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 40px;
+  padding-block: 20px;
+  padding-inline: max(40px, (100% - 1040px) / 2);
   background-color: #fff;
 }
 nav .download-button {
@@ -141,6 +142,7 @@ nav .site-logo {
   display: flex;
   gap: 16px;
   margin-top: 24px;
+  justify-content: flex-start;
 }
 #home .social-links a {
   display: inline-flex;
