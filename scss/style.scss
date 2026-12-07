@@ -409,3 +409,23 @@ nav {
     }
   }
 }
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 48px;
+
+  a {
+    color: #444;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover {
+      color: #2563eb;
+    }
+  }
+}
+
+
