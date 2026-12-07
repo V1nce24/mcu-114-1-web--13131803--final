@@ -1,6 +1,17 @@
 const links = document.querySelectorAll(".nav-links a");
 const header = document.querySelector("header");
 
+function updateScrollOffset() {
+  document.documentElement.style.setProperty(
+    "--header-offset",
+    `${header.offsetHeight + 16}px`
+  );
+}
+
+window.addEventListener("resize", updateScrollOffset);
+window.addEventListener("load", updateScrollOffset);
+updateScrollOffset();
+
 function updateActiveLink() {
   let currentId = "home";
 

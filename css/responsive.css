@@ -43,6 +43,9 @@
     width: 200px;
     height: 200px;
   }
+  #home .social-links {
+    justify-content: center;
+  }
   #about .intro-card {
     padding: 24px;
   }

@@ -11,7 +11,7 @@ main section {
   max-width: 1120px;
   margin-inline: auto;
   padding: 40px;
-  scroll-margin-top: 80px;
+  scroll-margin-top: var(--header-offset, 80px);
 }
 
 body {
@@ -38,6 +38,23 @@ nav {
   align-items: center;
   padding: 20px 40px;
   background-color: #fff;
+}
+nav .download-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  color: #222;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+nav .download-button:hover {
+  background-color: #2563eb;
+  color: #fff;
 }
 nav ul {
   display: flex;
@@ -100,6 +117,28 @@ nav a.active {
      object-fit: cover;
   border-radius: 50%;
   flex-shrink: 0;
+}
+#home .social-links {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+#home .social-links a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #222;
+  font-size: 20px;
+  text-decoration: none;
+}
+#home .social-links a:hover {
+  color: #2563eb;
+  border-color: #2563eb;
 }
 
 #about .intro-card {
