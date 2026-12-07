@@ -77,9 +77,22 @@ nav {
       color: #2563eb;
     }
 
+    position: relative;
+
     &.active {
       color: #2563eb;
-      border-bottom: 2px solid #2563eb;
+
+      &::after {
+        content: "";
+        position: absolute;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: currentColor;
+        left: 50%;
+        bottom: -12px;
+        transform: translateX(-50%);
+      }
     }
   }
 }

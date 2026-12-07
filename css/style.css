@@ -70,9 +70,22 @@ nav a {
 nav a:hover {
   color: #2563eb;
 }
+nav a {
+  position: relative;
+}
 nav a.active {
   color: #2563eb;
-  border-bottom: 2px solid #2563eb;
+}
+nav a.active::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%);
 }
 
 #home {
