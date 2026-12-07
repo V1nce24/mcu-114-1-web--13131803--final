@@ -25,6 +25,13 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
+
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+
+  &.scrolled {
+    border-bottom-color: #ddd;
+  }
 }
 
 nav {

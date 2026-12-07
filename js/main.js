@@ -4,6 +4,7 @@ const header = document.querySelector("header");
 function updateActiveLink() {
   let currentId = "home";
 
+  header.classList.toggle("scrolled", currentId !== "home");
   links.forEach((link) => {
     const target = document.querySelector(link.getAttribute("href"));
 
@@ -19,7 +20,7 @@ function updateActiveLink() {
     document.documentElement.scrollHeight - 2;
 
   if (isAtBottom) {
-    currentId = "contact";
+    currentId = "portfolio";
   }
   links.forEach((link) => {
     link.classList.toggle(
