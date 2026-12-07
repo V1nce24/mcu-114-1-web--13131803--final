@@ -40,5 +40,39 @@ nav a {
   text-decoration: none;
 }
 nav a:hover {
-  color: #6750a4;
+  color: #2563eb;
+}
+
+#home {
+  display: flex;
+  align-items: center;
+}
+#home .home-content {
+  max-width: 600px;
+}
+#home .name-tag {
+  background-color: #2563eb;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+#home h1 {
+  font-size: 40px;
+  margin: 24px 0 16px;
+}
+#home p {
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+#home .contact-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+#home .contact-button:hover {
+  background-color: #1d4ed8;
 }/*# sourceMappingURL=style.css.map */

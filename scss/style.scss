@@ -41,7 +41,47 @@ nav {
         text-decoration: none;
 
         &:hover {
-            color: #6750a4;
+            color: #2563eb;
         }
     }
+}
+
+#home {
+    display: flex;
+    align-items: center;
+
+    .home-content {
+        max-width: 600px;
+    }
+
+    .name-tag {
+        background-color: #2563eb;
+        color: #fff;
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+
+    h1 {
+        font-size: 40px;
+        margin: 24px 0 16px;
+    }
+
+    p {
+        line-height: 1.8;
+        margin-bottom: 24px;
+    }
+
+    .contact-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+
+    &:hover {
+        background-color: #1d4ed8;
+    }
+}
 }
