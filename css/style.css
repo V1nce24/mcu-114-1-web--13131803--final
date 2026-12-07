@@ -159,6 +159,29 @@ nav .site-logo {
   color: #2563eb;
   border-color: #2563eb;
 }
+#home .home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+#home .download-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #eee;
+  color: #222;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+#home .download-button:hover {
+  background-color: #ddd;
+}
 
 #about .intro-card {
   background-color: #fff;
